@@ -64,6 +64,7 @@ inp.files[0].size   // must equal the original byte size
 4. Edit step: drag the cover selector on the "Cover photo" strip to the wanted time
    (x ≈ strip_left + (strip_width − selector_width) × t/duration). Check the preview frame. **Next**.
 5. Caption: click "Add a caption...", type it (newlines are fine). Leave "Share to Facebook" as it is.
+   Instagram also shows an "Add AI label" toggle: report its state and ask; leave it OFF unless the user says to turn it on.
    Verify with `document.querySelector('[contenteditable=true]').innerText`.
 6. STOP and ask. On the yes, click **Share**. Upload takes 1–3 minutes ("Your reel has been shared.").
 7. Link: open `instagram.com/<account>/reels/`, take the first `/reel/` link, confirm the caption text and `<time datetime>` on it.
@@ -79,7 +80,7 @@ inp.files[0].size   // must equal the original byte size
 5. Wait for the upload to reach 100% ("Uploaded"). The copyright check should pass. "Content check lite" can still be running; it doesn't block posting.
 6. Re-read the description just before asking: TikTok's "History" hashtag row can append old, off-topic tags
    from earlier posts. Use topic hashtags (e.g. `#history #<subject> #historyfacts #documentary #truestory #theredpen #casefile`).
-7. STOP and ask. On the yes, click **Post**, then take the `/video/` link from Studio → Posts.
+7. STOP and ask. Scroll the Post button into view first (a click on a scrolled page can hit **Edit cover** instead). On the yes, click **Post**, then take the `/video/` link from Studio → Posts.
    It shows "Private / Content under review" for a while after posting. That is normal; don't change privacy.
 
 ## 5. Caption format ("Case file", the Red Pen series)
@@ -100,7 +101,7 @@ On <date>, <one-line hook with the twist>. <emoji>
 <question to the viewer>? 👇
 ```
 
-Examples: #001 The Birth of Money, #002 The End of Stalin. Increase the number every post.
+Examples: #001 The Birth of Money, #002 The End of Stalin, #003 The Bite. Increase the number every post.
 No hashtags on Instagram. On TikTok, add one line of topic hashtags only.
 
 ## 6. Finish
