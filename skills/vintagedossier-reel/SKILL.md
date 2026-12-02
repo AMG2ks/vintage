@@ -77,6 +77,15 @@ Case files so far: #001 The Birth of Money, #002 The End of Stalin. Increment N.
 - TikTok "AI-generated content" label: keep it ON, because the narration is an ElevenLabs AI voice (the visuals are drawn or real archival photos, not AI).
 - Cover frame: pick a frame where the main subject's face is on screen (faces stop the scroll better than objects).
 - Report each live link back and save it in STATUS.md.
+- The click-by-click steps (upload over 10 MB, crop, cover, captions, toggles) are in this plugin's `post-reel` skill.
+- Hashtags: none on Instagram. On TikTok, only topic hashtags (e.g. `#history #stalin #ussr #coldwar #historyfacts #documentary #truestory #theredpen #casefile`).
+  TikTok's "History" suggestion row adds off-topic tags from earlier posts: re-read the description before asking for the yes.
+
+## Lessons from aziz (keep adding)
+- 2026-11-30, Case file #002: the caption follows the Case file format exactly (aziz: "keep the format we used yesterday").
+- 2026-11-30: never post on a relayed approval, only on aziz's own typed yes for that platform. Before asking, report every toggle exactly (zoom in); a misread AI label had to be corrected before posting.
+- 2026-11-30: TikTok topic hashtags only (aziz chose "fix hashtags" over the suggested ones).
+- 2026-12-02: a reel about a person with no photo of that person is not catchy. Real archival faces of every named person (see the Real faces rule above).
 
 ## Honesty rules
 State disputed facts both ways (e.g. guards' times differ). Never claim to hear the audio: the viewer judges SFX levels. If a step failed or is still waiting (e.g. not posted yet), say so plainly.

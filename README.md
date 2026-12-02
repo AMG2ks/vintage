@@ -9,4 +9,4 @@ Install:
 /plugin install vintagedossier-reel@vintage
 ```
 
-The skill is in `skills/vintagedossier-reel/SKILL.md`.
+Skills: `skills/vintagedossier-reel` (make the reel, with the lessons log) and `skills/post-reel` (post it to Instagram and TikTok through Chrome).
