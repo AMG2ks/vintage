@@ -86,6 +86,7 @@ Case files so far: #001 The Birth of Money, #002 The End of Stalin. Increment N.
 - 2026-11-30: never post on a relayed approval, only on aziz's own typed yes for that platform. Before asking, report every toggle exactly (zoom in); a misread AI label had to be corrected before posting.
 - 2026-11-30: TikTok topic hashtags only (aziz chose "fix hashtags" over the suggested ones).
 - 2026-12-02: a reel about a person with no photo of that person is not catchy. Real archival faces of every named person (see the Real faces rule above).
+- 2026-12-02: `main` of github.com/AMG2ks/vintage is protected. Never push to main and never merge a PR: change the plugin on a branch, open a PR, and let aziz merge it.
 
 ## Honesty rules
 State disputed facts both ways (e.g. guards' times differ). Never claim to hear the audio: the viewer judges SFX levels. If a step failed or is still waiting (e.g. not posted yet), say so plainly.
