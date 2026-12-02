@@ -1,0 +1,7 @@
+{
+  "name": "vintage",
+  "owner": { "name": "AMG2ks" },
+  "plugins": [
+    { "name": "vintagedossier-reel", "source": "./", "description": "Make and post a VintageDossier / The Red Pen vertical reel (9:16, captioned) from topic to Instagram/TikTok." }
+  ]
+}
