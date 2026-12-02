@@ -12,6 +12,8 @@ The viewer supplies only choices and an ElevenLabs voiceover.
 **Real faces rule (aziz):** every named real person appears as a REAL archival photo (the pack's print treatment), and the
 main subject's face is on screen in the first 3 s. Maps, cards, motifs and props are drawn in SVG. Never AI images of real people or real events.
 
+**Before anything else, read `LESSONS.md` (aziz's rules and past mistakes) and `ledger.md` (topics and visual mechanics already used) in this skill's folder.**
+
 ## 0 Restore (every new machine; machines are temporary)
 1. Pack zip: `/mnt/project-files/uploads/hearth/18679acf-a2f1-4a26-9e0d-5d471a66c14d` (zip, no extension). Unzip into a work dir, read `MASTER-PROMPT.md` (the contract), `CLAUDE.md`, `.claude/skills/*/SKILL.md`.
 2. `bash 00-setup/setup.sh` (about 2-4 min, run in the background). Look at `99-exports/selftest.jpg`.
